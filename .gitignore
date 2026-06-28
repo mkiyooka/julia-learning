@@ -1,0 +1,18 @@
+# Julia
+*.jl.cov
+*.jl.mem
+/docs/build/
+
+# ノートブックのチェックポイント
+.ipynb_checkpoints/
+
+# CondaPkg が作るPython環境（連携サンプル用・再生成可能）
+.CondaPkg/
+
+# C連携のビルド生成物
+scripts/interop/c/*.so
+scripts/interop/c/*.dylib
+scripts/interop/c/*.dll
+
+# エディタ
+.vscode/
