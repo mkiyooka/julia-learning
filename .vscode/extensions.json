@@ -1,0 +1,17 @@
+{
+    "recommendations": [
+        // Julia拡張
+        "julialang.language-julia",
+        // Jupyter拡張
+        "ms-toolsai.jupyter",
+        // TOML拡張
+        "tamasfe.even-better-toml",
+        "tombi-toml.tombi",
+        // Markdown拡張
+        "DavidAnson.vscode-markdownlint",
+        "TakumiI.markdowntable",
+        // 汎用拡張
+        "esbenp.prettier-vscode",
+        "tekumara.typos-vscode"
+    ]
+}

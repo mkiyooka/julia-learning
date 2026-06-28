@@ -1,0 +1,71 @@
+{
+    "version": "2.0.0",
+    "options": {
+        "cwd": "${workspaceFolder}"
+    },
+    "tasks": [
+        {
+            "label": "setup",
+            "type": "shell",
+            "command": "make",
+            "args": ["setup"],
+            "group": "build",
+            "detail": "依存復元 + カーネル登録",
+            "problemMatcher": []
+        },
+        {
+            "label": "notebook",
+            "type": "shell",
+            "command": "make",
+            "args": ["nb"],
+            "group": "build",
+            "detail": "Jupyter ノートブック起動",
+            "problemMatcher": []
+        },
+        {
+            "label": "format",
+            "type": "shell",
+            "command": "make",
+            "args": ["fmt"],
+            "group": "build",
+            "detail": "JuliaFormatter でコード整形",
+            "problemMatcher": []
+        },
+        {
+            "label": "test",
+            "type": "shell",
+            "command": "make",
+            "args": ["test"],
+            "group": { "kind": "test", "isDefault": true },
+            "detail": "演習の解答を検証",
+            "problemMatcher": []
+        },
+        {
+            "label": "strip",
+            "type": "shell",
+            "command": "make",
+            "args": ["strip"],
+            "group": "build",
+            "detail": "ノートブック出力除去",
+            "problemMatcher": []
+        },
+        {
+            "label": "mini-test",
+            "type": "shell",
+            "command": "make",
+            "args": ["mini-test"],
+            "group": "test",
+            "detail": "MiniProject テスト",
+            "problemMatcher": []
+        },
+        {
+            "label": "mini-fmt",
+            "type": "shell",
+            "command": "make",
+            "args": ["mini-fmt"],
+            "group": "build",
+            "detail": "MiniProject 整形",
+            "problemMatcher": []
+        }
+    ]
+}

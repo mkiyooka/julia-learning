@@ -14,5 +14,4 @@ scripts/interop/c/*.so
 scripts/interop/c/*.dylib
 scripts/interop/c/*.dll
 
-# エディタ
-.vscode/
+# エディタ（.vscode/ と .zed/ はリポジトリに含める）

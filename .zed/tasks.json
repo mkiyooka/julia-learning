@@ -1,0 +1,44 @@
+[
+    {
+        "label": "setup",
+        "command": "make",
+        "args": ["setup"],
+        "tags": ["build"]
+    },
+    {
+        "label": "notebook",
+        "command": "make",
+        "args": ["nb"],
+        "tags": ["build"]
+    },
+    {
+        "label": "format",
+        "command": "make",
+        "args": ["fmt"],
+        "tags": ["format"]
+    },
+    {
+        "label": "test (exercises)",
+        "command": "make",
+        "args": ["test"],
+        "tags": ["test"]
+    },
+    {
+        "label": "strip (notebook output)",
+        "command": "make",
+        "args": ["strip"],
+        "tags": ["build"]
+    },
+    {
+        "label": "mini-test (MiniProject)",
+        "command": "make",
+        "args": ["mini-test"],
+        "tags": ["test"]
+    },
+    {
+        "label": "mini-fmt (MiniProject)",
+        "command": "make",
+        "args": ["mini-fmt"],
+        "tags": ["format"]
+    }
+]

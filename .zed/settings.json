@@ -1,0 +1,42 @@
+{
+    // ========================================
+    // Remote Settings (Keep in repository)
+    // - Source Code
+    // - Terminal
+    // - Tasks
+    // - Language Servers
+    // ========================================
+    "languages": {
+        "Julia": {
+            "format_on_save": "on",
+            "tab_size": 4
+        },
+        "JSON": {
+            "tab_size": 4,
+            "format_on_save": "on"
+        },
+        "JSONC": {
+            "tab_size": 4,
+            "format_on_save": "on"
+        },
+        "TOML": {
+            "format_on_save": "on",
+            "formatter": "language_server"
+        },
+        "Markdown": {
+            "format_on_save": "on",
+            "formatter": "language_server"
+        }
+    },
+    "file_scan_exclusions": [
+        "**/.git",
+        "**/.svn",
+        "**/.hg",
+        "**/.jj",
+        "**/CVS",
+        "**/.DS_Store",
+        "**/Thumbs.db",
+        "**/.CondaPkg",
+        "**/.ipynb_checkpoints"
+    ]
+}

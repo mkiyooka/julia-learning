@@ -1,0 +1,62 @@
+{
+    /* Julia file settings */
+    "[julia]": {
+        "editor.formatOnSave": true,
+        "editor.rulers": [92]
+    },
+
+    /* toml file settings */
+    "[toml]": {
+        "editor.defaultFormatter": "tombi-toml.tombi",
+        "editor.formatOnSave": true
+    },
+
+    /* json, jsonc */
+    "[json][jsonc]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+
+    /* yaml */
+    "[yaml]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+
+    /* markdown */
+    "[markdown]": {
+        "editor.defaultFormatter": "DavidAnson.vscode-markdownlint",
+        "editor.formatOnSave": true,
+        "editor.wordWrap": "on",
+        "editor.quickSuggestions": {
+            "comments": "off",
+            "strings": "off",
+            "other": "off"
+        }
+    },
+    "markdown-preview-enhanced.breakOnSingleNewLine": false,
+
+    /* Julia language server */
+    "julia.executablePath": "",
+    "julia.environmentPath": "${workspaceFolder}",
+
+    "files.associations": {
+        "settings.json": "jsonc"
+    },
+
+    /* ignore, exclude settings */
+    "files.exclude": {
+        "**/.CondaPkg": true,
+        "**/.ipynb_checkpoints": true
+    },
+    "files.watcherExclude": {
+        "**/.CondaPkg": true,
+        "**/.ipynb_checkpoints": true,
+        "**/Manifest.toml": true
+    },
+    "search.exclude": {
+        "**/.CondaPkg": true,
+        "**/.ipynb_checkpoints": true,
+        "**/Manifest.toml": true
+    }
+}
